@@ -53,7 +53,7 @@ html, body, #map {
     <body>
 
 <div id="titlebar">
-    CHAMARAJANAGAR SEDIMENT TRANSPORT INDEX
+    CHAMARAJANAGAR - SEDIMENT TRANSPORT INDEX
 </div>
 
 <div id="map">
@@ -164,7 +164,7 @@ title.onAdd = function (map) {
     return this._div;
 };
 title.update = function () {
-    this._div.innerHTML = '<h2>CHAMARAJANAGAR SEDIMENT TRANSPORT INDEX</h2>';
+    this._div.innerHTML = '<h2>CHAMARAJANAGAR  SEDIMENT  TRANSPORT  INDEX</h2>';
 };
 title.addTo(map);
 
@@ -366,9 +366,9 @@ abstract.hide = function () {
         bounds_group.addLayer(layer_idw_sti_3);
         map.addLayer(layer_idw_sti_3);
         var overlaysTree = [
-            {label: "idw_sti", layer: layer_idw_sti_3},
-            {label: '<img src="legend/chmar_bound_2.png" /> chmar_bound', layer: layer_chmar_bound_2},
-            {label: '<img src="legend/DI_1.png" /> DI', layer: layer_DI_1},
+            {label: '<img src="legend/chmar_bound_2.png" /> CHAMARAJANAGAR', layer: layer_chmar_bound_2},
+			{label: "STI", layer: layer_idw_sti_3},
+            {label: '<img src="legend/DI_1.png" /> DATA', layer: layer_DI_1},
             {label: "OSM Standard", layer: layer_OSMStandard_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
